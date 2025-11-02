@@ -1,0 +1,172 @@
+body {
+    font-family: "Georgia", serif;
+    background: #2d2010;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #222;
+    margin: 0;
+}
+
+.book {
+    background: linear-gradient(to right, #f9f9f9 49.8%, #fefefe 50.2%);
+    width: 900px;
+    height: 620px;
+    display: flex;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+    border: 10px solid #8B4513;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+    font-size: 7.3pt;
+}
+
+/* Efeito de dobra central */
+.book::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.Tim {
+    border-bottom: 2px blue solid;
+}
+
+
+.top-right {
+    text-align: right;
+}
+
+.page {
+    width: 50%;
+    padding: 40px 50px;
+    position: relative;
+    line-height: 1.6;
+    background: #fff;
+}
+
+.page.left {
+    box-shadow: inset -10px 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.page.right {
+    box-shadow: inset 10px 0 20px rgba(0, 0, 0, 0.1);
+}
+
+header h4 {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.divider {
+    width: 60px;
+    height: 2px;
+    background: #000;
+    margin: 10px auto 25px;
+}
+
+h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.dropcap {
+    font-size: 2.5rem;
+    float: left;
+    line-height: 1;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+code {
+    color: #fff;
+    background: rgb(121, 119, 119);
+    padding: 1px;
+    border-radius: 3px;
+    font-family: "Courier New", monospace;
+}
+
+ul {
+    list-style-type: circle;
+    padding-left: 25px;
+}
+
+.hl-yellow {
+    background-color: yellow;
+
+}
+
+.hl-pink {
+    background-color: #cc698a;
+}
+
+.hl-blue {
+    background-color: #2196f3;
+}
+
+.hl-green {
+    background-color: #4caf50;
+}
+
+.hl-orange {
+    background-color: #ff9800;
+}
+
+.footer1 {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    font-size: 0.9rem;
+    color: black;
+}
+
+.footer2 {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    font-size: 0.9rem;
+    color: black;
+}
+
+/* Sombra nas bordas do "livro" */
+.page::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 40px;
+    pointer-events: none;
+}
+
+.page.left::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(0, 0, 0, 0.08), transparent);
+}
+
+.page.right::after {
+    left: 0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.08), transparent);
+}
+
+em {
+    color: grey;
+
+}
